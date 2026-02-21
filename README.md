@@ -9,9 +9,11 @@
 
 ## Core Principles
 
-- **One-person team**: Human handles product direction and acceptance; AI Agents handle all coding
-- **Unattended AI development**: AI Agents (Cursor) write code autonomously; humans verify deliverables
-- **AI as participant, not owner**: In production, LLMs participate in specific system functions (NLP, knowledge extraction) but don't autonomously decide what to do
+- **Developer is NOT a programmer**: Human describes needs in natural language, AI does all coding
+- **AI writes, human accepts**: All code, tests, and technical docs written by AI Agents; human verifies business results
+- **Automate everything**: Code → lint → test → build → deploy is fully automated; human only checks "does it work correctly?"
+- **Natural language first**: Task cards, requirements, and bug reports are all in natural language
+- **AI as participant in production**: In the running system, LLMs participate in specific functions (NLP, knowledge extraction) but don't autonomously decide what to do
 - **Minimal infrastructure**: 3 external services (PostgreSQL + Qdrant + App), not 7+
 - **Modular monolith**: Single Python process with strict module boundaries, not microservices
 
